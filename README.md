@@ -33,4 +33,4 @@ Ready to start farming XP on Abstract L2? Head over to the releases section to d
 2. Configure your wallets and settings in the configuration file.
 3. Use your free trial key (`7HGA3-B27KL-5A6B5M`) to activate the software.
 4. Run the bot and monitor your automated activity.
-     
+      
